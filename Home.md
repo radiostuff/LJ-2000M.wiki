@@ -6,7 +6,7 @@
 	RadioStuff@Groups.io
 
 # Hardware
-## * [Options]
+## * [Hardware Options]
 ## * [Hardware Description]
 ## * [Schematic Diagrams]
 ## * [BOM]

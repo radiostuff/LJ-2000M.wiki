@@ -15,7 +15,7 @@
 # Firmware
 ## [Firmware Description]
 ## [Firmware Installation]
-## [Firmware Compiling](Firmware Compiling)
+[Firmware Compiling](Firmware Compiling)
 
 # [Testing]
 

@@ -27,11 +27,11 @@ Community Forum [RadioStuff@Groups.io](https://groups.io/g/RadioStuff) Created b
 * screensaver mode with customizable screensaver messages
 
 # Hardware
-## * [Hardware Options]
-## * [Hardware Description]
-## * [Schematic Diagrams]
-## * [BOM]
-## * [Assembly]
+## [Hardware Options](wiki/Hardware-Options)
+## [Hardware Description]
+## [Schematic Diagrams]
+## [BOM]
+## [Assembly]
 
 # Firmware
 ## [Firmware Description]

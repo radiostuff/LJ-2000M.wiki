@@ -13,9 +13,9 @@
 ## * [Assembly]
 
 # Firmware
-## * [Firmware Description]
-## * [Firmware Installation]
-## * [Firmware Compiling](Firmware Compiling)
+## [Firmware Description]
+## [Firmware Installation]
+## [Firmware Compiling](Firmware Compiling)
 
 # [Testing]
 

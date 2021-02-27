@@ -92,7 +92,7 @@
 * 2 x RF switch 4256-63
 
 # **Version:** LJ-2K+ Integrated Dual Channel HF Power Meter V1.0 (Still in development) to be used with external couplers
-**Developer:** Johan G. Holstein PD0LEW
+**Developer:** Robert C. Entwistle Jr.
 
 **Date:** Ongoing
 
